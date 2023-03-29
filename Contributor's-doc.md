@@ -1,4 +1,4 @@
-**Mentors Management System - Doc**
+**Mentors Management System - Product Brief**
 
 Mentors Management System(MMS) is a people management app that enables proper coordination of mentors needed to execute projects, ranging from recruitment to offboarding.
 
